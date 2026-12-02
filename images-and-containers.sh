@@ -10,3 +10,4 @@ docker stop name                                            # Остановит
 docker start name                                           # Запустить контейнер
 docker rm name                                              # Удалить ОСТАНОВЛЕННЫЙ контейнер
 docker system prune                                         # Очистить все установленные контейнеры
+docker inspect name                                         # Всё о контейнере в формате JSON
